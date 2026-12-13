@@ -23,6 +23,7 @@
     "/features/mcp",
     "/features/profiles",
     "/features/shopping-list",
+    "/links",
     "/storage",
     "/storage/cloudflare-r2",
     "/storage/local",
